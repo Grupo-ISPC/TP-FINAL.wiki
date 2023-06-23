@@ -1,5 +1,5 @@
 
-Este es un proyecto desarrollados mediante las consignas asignadas por la institución ISPC de Córdoba, en la cual se solicita desarrollar  un programa que le permita al usuario consultar una serie de leyes. Las cuales fueron hechas y organizadas con la base de datos MySQL y el programa a desarrollar con Python.
+Este es un proyecto desarrollado mediante las consignas asignadas por la institución ISPC de Córdoba, en la cual se solicita desarrollar  un programa que le permita al usuario consultar una serie de leyes. Las cuales fueron organizadas con el sistema de administración de bases de datos MySQL y el programa a desarrollar con Python.
 Integrantes del grupo:
 Ayala Victoria    vicky_ayala1988@outlook.com victoriaayala123,
 Demin Mauricio    deminmauricio@gmail.com MauricioGD,
