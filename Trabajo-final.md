@@ -8,7 +8,7 @@ Aveiro Agustín    aveiroemilio@gmail.com AgusAveiro,
 Falconi Virginia  falconivirginia@gmail.com VirginiaFalconi,
 Cardozo Axel      kakashigame4564@gmail.com ExpertHacker444,
 Arias Facundo     facundo_arias1988@hotmail.com FacundoArias10.
-Beltramone Mateo  mateobeltramone2000@gmail.com Mateo88XD,
+
 
 En el  desarrollo del programa se tuvo dos bajas de los siguientes compañeros:
 krocressatti Carolina,
